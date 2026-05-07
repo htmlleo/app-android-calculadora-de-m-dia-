@@ -1,0 +1,18 @@
+buildscript {
+    ext {
+        kotlin_version = '1.9.0' // Versão estável mais recente do Kotlin
+        gradle_version = '8.13.2' // Versão estável mais recente do Gradle Plugin
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath "com.android.tools.build:gradle:$gradle_version"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

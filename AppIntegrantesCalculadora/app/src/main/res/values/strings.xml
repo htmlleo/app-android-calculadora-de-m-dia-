@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">App Integrantes e Calculadora</string>
+    <string name="tab_members">Integrantes</string>
+    <string name="tab_calculator">Calculadora</string>
+    <string name="loading">Carregando...</string>
+    <string name="calculate_average">Calcular Média</string>
+    <string name="reset">Resetar</string>
+    <string name="grade1_hint">Nota 1</string>
+    <string name="grade2_hint">Nota 2</string>
+    <string name="grade3_hint">Nota 3</string>
+    <string name="fill_all_grades">Por favor, preencha todas as notas.</string>
+    <string name="invalid_grades">Por favor, insira notas válidas.</string>
+    <string name="fields_reset">Campos resetados!</string>
+    <string name="member_details">Detalhes do Integrante</string>
+</resources>
